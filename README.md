@@ -1,6 +1,6 @@
 # Hi, I'm Nicholas O’Donnell 👋
 
-### Senior Software Engineer | Full-Stack Architecture • AI & LLM Engineering • Rapid Prototyping
+### Senior Software Engineer
 
 I'm a Senior Software Engineer with **12+ years of experience** architecting scalable web applications, R&D prototypes, and internal platforms across **EdTech, cybersecurity, and digital publishing**. 
 
